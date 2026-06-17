@@ -1,0 +1,51 @@
+.grid-container {
+    display: grid;
+    /*grid-template-columns: 33.3% 33.3% 33.3%;*/
+    grid-template-columns: repeat(3, 1fr); /*define 3 colunas */
+    grid-template-rows: repeat(3, 1fr); /*define 3 linhas */
+    width: 70%;
+    height: 600px;
+    margin: 0 auto;
+    gap: 20px; /*espaço entre as células*/
+    border-radius: 10px;
+}
+
+.uruguai {
+    background-color: rgba(0, 255, 255, 0.705);
+    border-radius: 10px;
+}
+.brasil {
+    background-color: rgba(0, 255, 115, 0.705);
+}
+.japao {
+    background-color: rgba(255, 146, 146, 0.705);
+}
+.estados-unidos {
+    background-color: rgba(0, 60, 255, 0.705);
+}
+.mexico {
+    background-color: rgba(0, 196, 26, 0.705);
+}
+.canada {
+    background-color: rgba(255, 32, 32, 0.705);
+}
+.alemanha {
+    background-color: rgba(255, 94, 0, 0.705);
+}
+.equador {
+    background-color: rgba(255, 238, 0, 0.705);
+}
+.colombia {
+    background-color: rgba(255, 151, 53, 0.705);
+}
+
+/*alinhamento ao centro*/
+.pais {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+body {
+    background-color: rgb(255, 255, 255);
+}
